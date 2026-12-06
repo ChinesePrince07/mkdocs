@@ -138,6 +138,11 @@ two levels of navigation are supported.
 
 ![ReadTheDocs](../img/readthedocs.png)
 
+The sidebar lists section headings nested under the first heading in the page's
+table of contents. Start each page with a single `#` title and use `##` or deeper
+headings for its sections. A title in the page metadata can set the page label
+but does not group its section headings.
+
 In addition to the default [theme configuration options][theme], the `readthedocs`
 theme supports the following options:
 
